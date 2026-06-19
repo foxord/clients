@@ -1,0 +1,156 @@
+=== METRICS ===
+Total requests: 1
+2xx: 1, 4xx: 0, 5xx: 0
+===============
+=== METRICS ===
+Total requests: 1
+2xx: 0, 4xx: 0, 5xx: 1
+===============
+=== METRICS ===
+Total requests: 2
+2xx: 0, 4xx: 0, 5xx: 2
+===============
+=== METRICS ===
+Total requests: 1
+2xx: 0, 4xx: 0, 5xx: 1
+===============
+=== METRICS ===
+Total requests: 2
+2xx: 0, 4xx: 0, 5xx: 1
+===============
+=== METRICS ===
+Total requests: 3
+2xx: 0, 4xx: 0, 5xx: 2
+===============
+=== METRICS ===
+Total requests: 1
+2xx: 0, 4xx: 0, 5xx: 1
+===============
+=== METRICS ===
+Total requests: 2
+2xx: 0, 4xx: 0, 5xx: 1
+===============
+=== METRICS ===
+Total requests: 3
+2xx: 1, 4xx: 0, 5xx: 1
+===============
+=== METRICS ===
+Total requests: 4
+2xx: 1, 4xx: 0, 5xx: 1
+===============
+=== METRICS ===
+Total requests: 5
+2xx: 2, 4xx: 0, 5xx: 1
+===============
+=== METRICS ===
+Total requests: 6
+2xx: 3, 4xx: 0, 5xx: 1
+===============
+=== METRICS ===
+Total requests: 7
+2xx: 4, 4xx: 0, 5xx: 1
+===============
+=== METRICS ===
+Total requests: 8
+2xx: 5, 4xx: 0, 5xx: 1
+===============
+=== METRICS ===
+Total requests: 9
+2xx: 6, 4xx: 0, 5xx: 1
+===============
+=== METRICS ===
+Total requests: 10
+2xx: 7, 4xx: 0, 5xx: 1
+===============
+=== METRICS ===
+Total requests: 11
+2xx: 8, 4xx: 0, 5xx: 1
+===============
+=== METRICS ===
+Total requests: 12
+2xx: 9, 4xx: 0, 5xx: 1
+===============
+=== METRICS ===
+Total requests: 13
+2xx: 10, 4xx: 0, 5xx: 1
+===============
+=== METRICS ===
+Total requests: 14
+2xx: 11, 4xx: 0, 5xx: 1
+===============
+=== METRICS ===
+Total requests: 15
+2xx: 12, 4xx: 0, 5xx: 1
+===============
+=== METRICS ===
+Total requests: 16
+2xx: 12, 4xx: 0, 5xx: 1
+===============
+=== METRICS ===
+Total requests: 17
+2xx: 13, 4xx: 0, 5xx: 1
+===============
+=== METRICS ===
+Total requests: 18
+2xx: 14, 4xx: 0, 5xx: 1
+===============
+=== METRICS ===
+Total requests: 19
+2xx: 14, 4xx: 1, 5xx: 1
+===============
+=== METRICS ===
+Total requests: 20
+2xx: 14, 4xx: 1, 5xx: 2
+===============
+=== METRICS ===
+Total requests: 1
+2xx: 1, 4xx: 0, 5xx: 0
+===============
+=== METRICS ===
+Total requests: 1
+2xx: 0, 4xx: 1, 5xx: 0
+===============
+=== METRICS ===
+Total requests: 2
+2xx: 1, 4xx: 1, 5xx: 0
+===============
+=== METRICS ===
+Total requests: 3
+2xx: 1, 4xx: 2, 5xx: 0
+===============
+=== METRICS ===
+Total requests: 4
+2xx: 1, 4xx: 3, 5xx: 0
+===============
+=== METRICS ===
+Total requests: 5
+2xx: 2, 4xx: 3, 5xx: 0
+===============
+=== METRICS ===
+Total requests: 6
+2xx: 3, 4xx: 3, 5xx: 0
+===============
+=== METRICS ===
+Total requests: 7
+2xx: 4, 4xx: 3, 5xx: 0
+===============
+=== METRICS ===
+Total requests: 1
+2xx: 0, 4xx: 1, 5xx: 0
+===============
+=== METRICS ===
+Total requests: 1
+2xx: 0, 4xx: 1, 5xx: 0
+===============
+=== METRICS ===
+Total requests: 1
+2xx: 1, 4xx: 0, 5xx: 0
+===============
+=== METRICS ===
+Total requests: 1
+2xx: 0, 4xx: 1, 5xx: 0
+===============
+=== METRICS ===
+Total requests: 2
+2xx: 1, 4xx: 1, 5xx: 0
+===============

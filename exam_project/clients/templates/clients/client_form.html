@@ -1,0 +1,20 @@
+{% extends 'clients/base.html' %}
+{% block title %}{% if client %}Редактирование{% else %}Создание{% endif %}{% endblock %}
+{% block content %}
+<h1>{% if client %}Редактирование клиента{% else %}Новый клиент{% endif %}</h1>
+{% if form.errors %}
+    <div class="alert alert-danger">
+        {% for field, errors in form.errors.items %}
+            {% for error in errors %}
+                <p>{{ error }}</p>
+            {% endfor %}
+        {% endfor %}
+    </div>
+{% endif %}
+<form method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit" class="btn btn-success">Сохранить</button>
+    <a href="{% url 'client_list' %}" class="btn btn-secondary">Отмена</a>
+</form>
+{% endblock %}
